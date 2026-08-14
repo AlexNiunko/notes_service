@@ -30,7 +30,7 @@ public class NoteServiceImpl implements NoteService {
                 request.tags() == null ? Set.of() : request.tags()
         ));
 
-        return new NoteCreationResponse(note.getId(),note.getCreatedAt());
+        return new NoteCreationResponse(note.getId(), note.getCreatedAt());
     }
 
 
@@ -53,7 +53,7 @@ public class NoteServiceImpl implements NoteService {
     @Override
     public String deleteById(UUID id) {
 
-        boolean result=noteRepository.deleteById(noteRepository.findById(id)
+        boolean result = noteRepository.deleteById(noteRepository.findById(id)
                 .orElseThrow(() -> new RuntimeException(String.format(NOT_FOUND, id))).getId());
 
         return result

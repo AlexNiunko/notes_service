@@ -7,14 +7,14 @@ import org.senla.notesservice.entity.Note;
 
 public interface NoteRepository {
 
-        Note save(Note note);
+    Note save(Note note);
 
-        Optional<Note> findById(UUID id);
+    Optional<Note> findById(UUID id);
 
-        List<Note> findAll();
+    List<Note> findAll();
 
-        List<Note> findByTag(String tag);
+    List<Note> findByTag(String tag);
 
-        boolean deleteById(UUID id);
+    boolean deleteById(UUID id);
 
 }
