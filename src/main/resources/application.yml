@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: notes_service
+
+
+server:
+  port: 8080
+
+
