@@ -1,4 +1,4 @@
-package org.senla.notes_service;
+package org.senla.notesservice;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
